@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: agile-tanvi-7b7a994e73-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: agile-tanvi-7b7a994e73
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
